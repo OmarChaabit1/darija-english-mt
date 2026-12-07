@@ -1,0 +1,7 @@
+pandas
+sacrebleu==2.6.0
+torch
+transformers
+sentencepiece
+accelerate
+bitsandbytes
