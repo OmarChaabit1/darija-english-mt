@@ -112,7 +112,8 @@ Validation loss: 1.62, 1.49, then 1.48 and 1.46 after resuming.
 
 - A single small language model: nothing here says how larger commercial models would do.
 - System B is tested on the same corpus it was trained on; out-of-domain text was not tested.
-- About one reference in four is wrong or incomplete, which affects both training and scores.
+- In our review, about one reference in four was wrong and another one in five only acceptable,
+  which affects both training and scores.
 - One training run, one random seed.
 
 ## Intended use
